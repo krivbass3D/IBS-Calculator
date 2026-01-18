@@ -1,0 +1,5 @@
+{
+  "name": "IBS Leipzig Calculator",
+  "description": "An interactive calculator for German language courses at IBS Leipzig, designed as a Telegram Mini App.",
+  "requestFramePermissions": []
+}
